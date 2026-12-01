@@ -72,7 +72,7 @@
       "host": "enoete.github.io"
     }
   ],
-  "generatedAt": "2026-12-01T17:03:59.926Z",
+  "generatedAt": "2026-12-01T17:07:17.627Z",
   "sourceBin": "6aa953c7ac6210605ad0a374",
   "topicCount": 11,
   "failures": 0,
@@ -132,7 +132,7 @@
         "sections": 8,
         "updated": "2026-09-15"
       },
-      "fetchedAt": "2026-12-01T17:03:57.086Z"
+      "fetchedAt": "2026-12-01T17:07:15.444Z"
     },
     {
       "id": "logic-gates",
@@ -186,7 +186,7 @@
         "sections": 10,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-12-01T17:03:57.162Z"
+      "fetchedAt": "2026-12-01T17:07:15.482Z"
     },
     {
       "id": "combinational",
@@ -241,7 +241,7 @@
         "sections": 9,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-12-01T17:03:57.256Z"
+      "fetchedAt": "2026-12-01T17:07:15.516Z"
     },
     {
       "id": "seven-segment-lab",
@@ -289,7 +289,7 @@
         "sections": 8,
         "updated": "2026-09-22"
       },
-      "fetchedAt": "2026-12-01T17:03:57.320Z"
+      "fetchedAt": "2026-12-01T17:07:15.675Z"
     },
     {
       "id": "flip-flops",
@@ -361,7 +361,7 @@
         "sections": 10,
         "updated": "2026-09-29"
       },
-      "fetchedAt": "2026-12-01T17:03:57.410Z"
+      "fetchedAt": "2026-12-01T17:07:15.739Z"
     },
     {
       "id": "registers",
@@ -430,7 +430,7 @@
         "sections": 10,
         "updated": "2026-10-02"
       },
-      "fetchedAt": "2026-12-01T17:03:57.485Z"
+      "fetchedAt": "2026-12-01T17:07:15.799Z"
     },
     {
       "id": "cpu",
@@ -491,7 +491,7 @@
         "sections": 10,
         "updated": "2026-09-16"
       },
-      "fetchedAt": "2026-12-01T17:03:57.551Z"
+      "fetchedAt": "2026-12-01T17:07:15.837Z"
     },
     {
       "id": "data-representation",
@@ -535,15 +535,15 @@
         "sections": 7,
         "updated": "2026-09-19"
       },
-      "fetchedAt": "2026-12-01T17:03:57.704Z"
+      "fetchedAt": "2026-12-01T17:07:15.900Z"
     },
     {
       "id": "revision-1-9",
       "url": "https://enoete.github.io/compsciu1_revision/",
       "title": "Revision: topics 1 to 7",
-      "blurb": "Find out which topics you are actually weak on in eight minutes, then drill them. Eight topics, eight drills, a 30-question Paper 1 practice and six Paper 2 tasks with mark schemes.",
+      "blurb": "Find out which topics you are actually weak on in eight minutes, then drill them. Eight topics, eight drills, a 29-question Paper 1 practice and five Paper 2 tasks with mark schemes.",
       "number": 8,
-      "status": "locked",
+      "status": "live",
       "tags": [
         "Storage",
         "Logic gates",
@@ -552,21 +552,20 @@
         "Flip-flops",
         "Registers",
         "CPU",
-        "Data representation",
-        "Problem solving"
+        "Data representation"
       ],
       "accent": "#9B2235",
       "icon": "",
       "meta": {
-        "title": "End-of-module Revision — Topics 1 to 9",
-        "description": "Find out which topics you are actually weak on in eight minutes, then drill them. Eight topics, eight drills, a 30-question Paper 1 practice and six Paper 2 tasks with mark schemes.",
+        "title": "End-of-module Revision — Topics 1 to 7",
+        "description": "Find out which topics you are actually weak on in eight minutes, then drill them. Eight topics, eight drills, a 29-question Paper 1 practice and five Paper 2 tasks with mark schemes.",
         "image": "",
         "siteName": "CS Unit 1 · CFBC",
         "themeColor": "#9B2235",
         "duration": "120 min",
         "difficulty": "Revision",
         "objectives": "9",
-        "questions": "50",
+        "questions": "45",
         "topics": [
           "Storage",
           "Logic gates",
@@ -575,12 +574,11 @@
           "Flip-flops",
           "Registers",
           "CPU",
-          "Data representation",
-          "Problem solving"
+          "Data representation"
         ],
         "activities": [
           "Diagnostic",
-          "Nine topic drills",
+          "Eight topic drills",
           "Paper 1 practice",
           "Paper 2 tasks",
           "Exam-day checklist"
@@ -588,7 +586,7 @@
         "sections": 5,
         "updated": "2026-12-01"
       },
-      "fetchedAt": "2026-12-01T17:03:57.785Z"
+      "fetchedAt": "2026-12-01T17:07:15.936Z"
     },
     {
       "id": "problem-solving",
@@ -647,7 +645,7 @@
         "sections": 9,
         "updated": "2026-11-13"
       },
-      "fetchedAt": "2026-12-01T17:03:58.015Z"
+      "fetchedAt": "2026-12-01T17:07:15.988Z"
     },
     {
       "id": "problem-solving-lab",
@@ -697,7 +695,7 @@
         "sections": 6,
         "updated": "2026-11-24"
       },
-      "fetchedAt": "2026-12-01T17:03:58.098Z"
+      "fetchedAt": "2026-12-01T17:07:16.047Z"
     }
   ]
 }
