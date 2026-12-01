@@ -72,10 +72,10 @@
       "host": "enoete.github.io"
     }
   ],
-  "generatedAt": "2026-11-30T21:25:17.435Z",
+  "generatedAt": "2026-12-01T16:08:02.683Z",
   "sourceBin": "6aa953c7ac6210605ad0a374",
-  "topicCount": 10,
-  "failures": 0,
+  "topicCount": 11,
+  "failures": 1,
   "topics": [
     {
       "id": "storage",
@@ -132,7 +132,7 @@
         "sections": 8,
         "updated": "2026-09-15"
       },
-      "fetchedAt": "2026-11-30T21:25:09.854Z"
+      "fetchedAt": "2026-12-01T16:08:00.053Z"
     },
     {
       "id": "logic-gates",
@@ -186,7 +186,7 @@
         "sections": 10,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-11-30T21:25:10.078Z"
+      "fetchedAt": "2026-12-01T16:08:00.112Z"
     },
     {
       "id": "combinational",
@@ -241,7 +241,7 @@
         "sections": 9,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-11-30T21:25:10.388Z"
+      "fetchedAt": "2026-12-01T16:08:00.178Z"
     },
     {
       "id": "seven-segment-lab",
@@ -289,7 +289,7 @@
         "sections": 8,
         "updated": "2026-09-22"
       },
-      "fetchedAt": "2026-11-30T21:25:10.486Z"
+      "fetchedAt": "2026-12-01T16:08:00.227Z"
     },
     {
       "id": "flip-flops",
@@ -361,7 +361,7 @@
         "sections": 10,
         "updated": "2026-09-29"
       },
-      "fetchedAt": "2026-11-30T21:25:10.588Z"
+      "fetchedAt": "2026-12-01T16:08:00.277Z"
     },
     {
       "id": "registers",
@@ -430,7 +430,7 @@
         "sections": 10,
         "updated": "2026-10-02"
       },
-      "fetchedAt": "2026-11-30T21:25:10.734Z"
+      "fetchedAt": "2026-12-01T16:08:00.338Z"
     },
     {
       "id": "cpu",
@@ -491,7 +491,7 @@
         "sections": 10,
         "updated": "2026-09-16"
       },
-      "fetchedAt": "2026-11-30T21:25:10.831Z"
+      "fetchedAt": "2026-12-01T16:08:00.412Z"
     },
     {
       "id": "data-representation",
@@ -535,7 +535,20 @@
         "sections": 7,
         "updated": "2026-09-19"
       },
-      "fetchedAt": "2026-11-30T21:25:11.580Z"
+      "fetchedAt": "2026-12-01T16:08:00.471Z"
+    },
+    {
+      "id": "revision-1-9",
+      "url": "https://enoete.github.io/compsciu1_revision/",
+      "title": "Revision: topics 1 to 9",
+      "blurb": "",
+      "number": 8,
+      "status": "locked",
+      "tags": [],
+      "accent": "#9B2235",
+      "icon": "",
+      "meta": {},
+      "fetchedAt": "2026-12-01T16:08:00.510Z"
     },
     {
       "id": "problem-solving",
@@ -594,7 +607,7 @@
         "sections": 9,
         "updated": "2026-11-13"
       },
-      "fetchedAt": "2026-11-30T21:25:11.695Z"
+      "fetchedAt": "2026-12-01T16:08:00.578Z"
     },
     {
       "id": "problem-solving-lab",
@@ -644,7 +657,7 @@
         "sections": 6,
         "updated": "2026-11-24"
       },
-      "fetchedAt": "2026-11-30T21:25:15.413Z"
+      "fetchedAt": "2026-12-01T16:08:00.773Z"
     }
   ]
 }
