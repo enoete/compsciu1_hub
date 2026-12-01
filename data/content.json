@@ -72,7 +72,7 @@
       "host": "enoete.github.io"
     }
   ],
-  "generatedAt": "2026-12-01T17:07:17.627Z",
+  "generatedAt": "2026-12-01T17:08:55.664Z",
   "sourceBin": "6aa953c7ac6210605ad0a374",
   "topicCount": 11,
   "failures": 0,
@@ -132,7 +132,7 @@
         "sections": 8,
         "updated": "2026-09-15"
       },
-      "fetchedAt": "2026-12-01T17:07:15.444Z"
+      "fetchedAt": "2026-12-01T17:08:53.838Z"
     },
     {
       "id": "logic-gates",
@@ -186,7 +186,7 @@
         "sections": 10,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-12-01T17:07:15.482Z"
+      "fetchedAt": "2026-12-01T17:08:53.937Z"
     },
     {
       "id": "combinational",
@@ -241,7 +241,7 @@
         "sections": 9,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-12-01T17:07:15.516Z"
+      "fetchedAt": "2026-12-01T17:08:53.996Z"
     },
     {
       "id": "seven-segment-lab",
@@ -289,7 +289,7 @@
         "sections": 8,
         "updated": "2026-09-22"
       },
-      "fetchedAt": "2026-12-01T17:07:15.675Z"
+      "fetchedAt": "2026-12-01T17:08:54.021Z"
     },
     {
       "id": "flip-flops",
@@ -361,7 +361,7 @@
         "sections": 10,
         "updated": "2026-09-29"
       },
-      "fetchedAt": "2026-12-01T17:07:15.739Z"
+      "fetchedAt": "2026-12-01T17:08:54.129Z"
     },
     {
       "id": "registers",
@@ -430,7 +430,7 @@
         "sections": 10,
         "updated": "2026-10-02"
       },
-      "fetchedAt": "2026-12-01T17:07:15.799Z"
+      "fetchedAt": "2026-12-01T17:08:54.152Z"
     },
     {
       "id": "cpu",
@@ -491,7 +491,7 @@
         "sections": 10,
         "updated": "2026-09-16"
       },
-      "fetchedAt": "2026-12-01T17:07:15.837Z"
+      "fetchedAt": "2026-12-01T17:08:54.192Z"
     },
     {
       "id": "data-representation",
@@ -535,7 +535,7 @@
         "sections": 7,
         "updated": "2026-09-19"
       },
-      "fetchedAt": "2026-12-01T17:07:15.900Z"
+      "fetchedAt": "2026-12-01T17:08:54.224Z"
     },
     {
       "id": "revision-1-9",
@@ -564,7 +564,7 @@
         "themeColor": "#9B2235",
         "duration": "120 min",
         "difficulty": "Revision",
-        "objectives": "9",
+        "objectives": "8",
         "questions": "45",
         "topics": [
           "Storage",
@@ -586,7 +586,7 @@
         "sections": 5,
         "updated": "2026-12-01"
       },
-      "fetchedAt": "2026-12-01T17:07:15.936Z"
+      "fetchedAt": "2026-12-01T17:08:54.267Z"
     },
     {
       "id": "problem-solving",
@@ -645,7 +645,7 @@
         "sections": 9,
         "updated": "2026-11-13"
       },
-      "fetchedAt": "2026-12-01T17:07:15.988Z"
+      "fetchedAt": "2026-12-01T17:08:54.298Z"
     },
     {
       "id": "problem-solving-lab",
@@ -695,7 +695,7 @@
         "sections": 6,
         "updated": "2026-11-24"
       },
-      "fetchedAt": "2026-12-01T17:07:16.047Z"
+      "fetchedAt": "2026-12-01T17:08:54.357Z"
     }
   ]
 }
