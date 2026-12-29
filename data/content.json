@@ -72,7 +72,7 @@
       "host": "enoete.github.io"
     }
   ],
-  "generatedAt": "2026-12-28T18:59:54.929Z",
+  "generatedAt": "2026-12-29T02:57:07.100Z",
   "sourceBin": "6aa953c7ac6210605ad0a374",
   "topicCount": 11,
   "failures": 0,
@@ -132,7 +132,7 @@
         "sections": 8,
         "updated": "2026-09-15"
       },
-      "fetchedAt": "2026-12-28T18:59:50.907Z"
+      "fetchedAt": "2026-12-29T02:57:04.820Z"
     },
     {
       "id": "logic-gates",
@@ -186,7 +186,7 @@
         "sections": 10,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-12-28T18:59:51.016Z"
+      "fetchedAt": "2026-12-29T02:57:04.868Z"
     },
     {
       "id": "combinational",
@@ -241,7 +241,7 @@
         "sections": 9,
         "updated": "2026-09-18"
       },
-      "fetchedAt": "2026-12-28T18:59:51.145Z"
+      "fetchedAt": "2026-12-29T02:57:04.928Z"
     },
     {
       "id": "seven-segment-lab",
@@ -289,7 +289,7 @@
         "sections": 8,
         "updated": "2026-09-22"
       },
-      "fetchedAt": "2026-12-28T18:59:51.245Z"
+      "fetchedAt": "2026-12-29T02:57:04.998Z"
     },
     {
       "id": "flip-flops",
@@ -361,7 +361,7 @@
         "sections": 10,
         "updated": "2026-09-29"
       },
-      "fetchedAt": "2026-12-28T18:59:51.413Z"
+      "fetchedAt": "2026-12-29T02:57:05.072Z"
     },
     {
       "id": "registers",
@@ -430,7 +430,7 @@
         "sections": 10,
         "updated": "2026-10-02"
       },
-      "fetchedAt": "2026-12-28T18:59:51.518Z"
+      "fetchedAt": "2026-12-29T02:57:05.113Z"
     },
     {
       "id": "cpu",
@@ -491,7 +491,7 @@
         "sections": 10,
         "updated": "2026-09-16"
       },
-      "fetchedAt": "2026-12-28T18:59:51.629Z"
+      "fetchedAt": "2026-12-29T02:57:05.169Z"
     },
     {
       "id": "data-representation",
@@ -535,7 +535,7 @@
         "sections": 7,
         "updated": "2026-09-19"
       },
-      "fetchedAt": "2026-12-28T18:59:51.742Z"
+      "fetchedAt": "2026-12-29T02:57:05.226Z"
     },
     {
       "id": "revision-1-9",
@@ -586,7 +586,7 @@
         "sections": 5,
         "updated": "2026-12-01"
       },
-      "fetchedAt": "2026-12-28T18:59:51.864Z"
+      "fetchedAt": "2026-12-29T02:57:05.315Z"
     },
     {
       "id": "problem-solving",
@@ -645,7 +645,7 @@
         "sections": 9,
         "updated": "2026-11-13"
       },
-      "fetchedAt": "2026-12-28T18:59:51.984Z"
+      "fetchedAt": "2026-12-29T02:57:05.379Z"
     },
     {
       "id": "problem-solving-lab",
@@ -695,7 +695,7 @@
         "sections": 6,
         "updated": "2026-11-24"
       },
-      "fetchedAt": "2026-12-28T18:59:52.102Z"
+      "fetchedAt": "2026-12-29T02:57:05.436Z"
     }
   ]
 }
